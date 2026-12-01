@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="dept_based_report_template">
+        <t t-call="web.html_container">
+            <t t-call="web.basic_layout">
+                <div class="page" style="font-family: Calibri;">
+                    <!-- HEADER -->
+                    <div class="row">
+                        <div class="col-4">
+                            <img t-if="env.company.logo"
+                                 t-att-src="image_data_uri(env.company.logo)"
+                                 style="max-height:120px; max-width:100px;"/>
+                        </div>
+                        <div class="col-4 text-center">
+                            <h5>Islamic Emirates of Afghanistan</h5>
+                            <p t-esc="env.user.company_id.name"/>
+                            <p>Directorate of Human Resource</p>
+                        </div>
+                        <div class="col-4">
+                            <t t-set="current_lang" t-value="env.lang or 'en_US'"/>
+                            <t t-set="is_rtl_lang"
+                               t-value="current_lang.startswith(('fa', 'ar', 'ps', 'he', 'ur'))"/>
+                            <img src="/egp_hr_org_structure/static/description/eia.png"
+                                 t-att-style="'float: right;' if not is_rtl_lang else 'float: left;'"
+                                 height="120" width="100"/>
+                        </div>
+                    </div>
+                    <!-- DYNAMIC TITLE -->
+                    <h2 style="text-align:center; background:#F2F2F2; padding:6px;">
+                        <t t-if="has_selected_departments">
+                            <t t-foreach="department_tree" t-as="root_dept">
+                                <t t-esc="root_dept.get('name')"/>
+                            </t>
+                            Organizational Structure Report
+                        </t>
+                        <t t-if="not has_selected_departments">
+                            Tashkil Based Positions Report
+                        </t>
+                        <t t-if="not department_tree and not docs">
+                            Organizational Structure Report
+                        </t>
+                    </h2>
+
+                    <!-- FILTER INFO - Show ALL selected Tashkils -->
+                    <div class="row">
+                        <div class="col-12">
+                            <p>
+                                <t t-if="has_selected_departments">
+                                    <strong>Selected Department:</strong>
+                                    <t t-foreach="department_tree" t-as="root_dept">
+                                        <t t-esc="root_dept.get('name')"/>
+                                    </t>
+                                </t>
+                                <t t-if="not has_selected_departments and docs">
+                                    <strong>Selected Tashkil(s):</strong>
+                                    <!-- Get unique Tashkils from all positions -->
+                                    <t t-set="unique_tashkils" t-value="[]"/>
+                                    <t t-foreach="docs" t-as="pos">
+                                        <t t-if="pos.tashkil_id and pos.tashkil_id.id not in unique_tashkils">
+                                            <t t-set="unique_tashkils" t-value="unique_tashkils + [pos.tashkil_id.id]"/>
+                                            <span style="display: inline-block; background-color: #E8E8E8; padding: 2px 8px; margin: 2px 5px; border-radius: 3px;">
+                                                <t t-esc="pos.tashkil_id.name"/>
+                                            </span>
+                                        </t>
+                                    </t>
+                                    <span style="margin-left: 20px; font-style: italic; color: #666;">
+                                        (Showing complete hierarchy from all departments)
+                                    </span>
+                                </t>
+                                <t t-if="not department_tree and not docs">
+                                    <strong>All Departments</strong>
+                                </t>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HIERARCHICAL STRUCTURE TABLE - ORG CHART STYLE -->
+                    <div style="margin-top:20px;">
+                        <table class="table table-bordered"
+                               style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
+                            <thead>
+                                <tr style="background-color: #2C3E50; color: white;">
+                                    <th style="width: 40%; padding: 8px;">Department / Position</th>
+                                    <th style="padding: 8px;">Code</th>
+                                    <th style="padding: 8px;">Type</th>
+                                    <th style="padding: 8px;">Rank</th>
+                                    <th style="padding: 8px;">Tashkil</th>
+                                    <th style="padding: 8px;">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-if="department_tree">
+                                    <t t-foreach="department_tree" t-as="dept">
+                                        <t t-call="egp_hr_org_structure.unlimited_depth_chart_template">
+                                            <t t-set="current_dept" t-value="dept"/>
+                                            <t t-set="level" t-value="0"/>
+                                            <t t-set="has_selected_departments" t-value="has_selected_departments"/>
+                                        </t>
+                                    </t>
+                                </t>
+                                <t t-if="not department_tree and docs">
+                                    <!-- Direct positions without department structure -->
+                                    <t t-foreach="docs" t-as="pos">
+                                        <tr>
+                                            <td style="padding-left: 35px;">
+                                                <span style="color: #666; margin-right: 8px;">•</span>
+                                                <t t-esc="pos.name"/>
+                                                <span style="background-color: #F0F0F0; padding: 1px 6px; margin-left: 10px; border-radius: 3px; font-size: 10px; color: #666;">
+                                                    No Department
+                                                </span>
+                                            </td>
+                                            <td t-esc="pos.code or ''"/>
+                                            <td>
+                                                <t t-if="pos.position_type == 'civil'">ملکی</t>
+                                                <t t-if="pos.position_type == 'military'">نظامی</t>
+                                                <t t-if="pos.position_type == 'NTA'">NTA</t>
+                                            </td>
+                                            <td>
+                                                <td>
+                                                    <t t-esc="pos.rank_id.name if pos.rank_id else ''"/>
+                                                </td>
+                                            </td>
+                                            <td t-esc="pos.tashkil_id.name"/>
+                                            <td>
+                                                <t t-if="pos.no_of_employee == 1">
+                                                    <span style="color: green;">✓ Filled</span>
+                                                </t>
+                                                <t t-else="">
+                                                    <span style="color: red;">○ Empty</span>
+                                                </t>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- SUMMARY -->
+                    <div class="row mt-3">
+                        <div class="col-12">
+                            <p>
+                                <strong>Total Positions:</strong>
+                                <t t-esc="len(docs)"/>
+                                <span style="float: right; font-size: 12px; color: #666;">
+                                    Generated:
+                                    <t t-esc="time.strftime('%Y-%m-%d %H:%M')"/>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- LEGEND - CORRECTED to match template symbols -->
+                    <div class="row mt-3">
+                        <div class="col-12">
+                            <div style="border: 1px solid #ddd; padding: 10px; background-color: #f9f9f9;">
+                                <p>
+                                    <strong>Legend:</strong>
+                                </p>
+                                <table style="width: 100%; border: none;">
+                                    <tr>
+                                        <td style="background-color: #D4E6F1; padding: 5px; width: 200px;">► Selected
+                                            Department
+                                        </td>
+                                        <td style="background-color: #E8E8E8; padding: 5px;">▪ Department (Level 0/1)
+                                        </td>
+                                        <td style="background-color: #F5F5F5; padding: 5px;">‣ Department (Level 2+)
+                                        </td>
+                                        <td style="padding: 5px;">• Position</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 5px;">
+                                            <span style="color: green;">✓ Filled</span>
+                                            /
+                                            <span style="color: red;">○ Empty</span>
+                                        </td>
+                                        <td style="padding: 5px; background-color: #FFC107; border-radius: 3px;">
+                                            SELECTED Badge
+                                        </td>
+                                        <td style="padding: 5px; background-color: #D0D0D0; border-radius: 3px;">Level
+                                            Badges
+                                        </td>
+                                        <td style="padding: 5px; background-color: #A9A9A9; color: white; border-radius: 3px;">
+                                            ROOT Badge
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="4"
+                                            style="padding: 8px; font-style: italic; color: #666; text-align: center; border-top: 1px dashed #ccc;">
+                                            <t t-if="has_selected_departments">
+                                                <strong>Hierarchy:</strong>
+                                                ► Selected → ▪ Level 1 → ‣ Level 2 → ‣ Level 3 ... (continues to deepest
+                                                level)
+                                            </t>
+                                            <t t-if="not has_selected_departments">
+                                                <strong>Hierarchy:</strong>
+                                                ▪ Root (Level 0) → ‣ Level 1 → ‣ Level 2 → ‣ Level 3 ... (continues to
+                                                deepest level)
+                                            </t>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- UNLIMITED DEPTH HIERARCHY TEMPLATE - Recursive for any depth -->
+    <template id="unlimited_depth_chart_template">
+        <!-- Department row with styling based on level and selection -->
+        <tr t-att-style="'background-color: ' + (
+            current_dept.get('is_selected') and '#D4E6F1' or
+            level == 0 and not has_selected_departments and '#E8E8E8' or
+            level == 0 and '#E8E8E8' or
+            level == 1 and '#F0F0F0' or
+            level == 2 and '#F5F5F5' or
+            '#FAFAFA'
+        ) + '; ' + (
+            current_dept.get('is_selected') and 'font-weight: bold; border-bottom: 1px solid #2C3E50;' or ''
+        )">
+            <!--            <td colspan="6" style="padding: 8px; padding-left: {{ 35 + (level * 35) }}px; border: 1px solid #ddd;">-->
+            <td colspan="6"
+                t-att-style="'padding:8px; padding-left:%spx; border:1px solid #ddd;' % (35 + (level * 35))">
+                <!-- Department indicator based on level - MATCHING LEGEND -->
+                <span style="margin-right: 8px; font-weight: bold;">
+                    <t t-if="current_dept.get('is_selected')">►</t>
+                    <t t-if="not current_dept.get('is_selected') and level == 0">▪</t>
+                    <t t-if="not current_dept.get('is_selected') and level >= 1">‣</t>
+                </span>
+
+                <t t-esc="current_dept.get('name')"/>
+
+                <!-- Badges -->
+                <t t-if="current_dept.get('is_selected')">
+                    <span style="background-color: #FFC107; color: black; padding: 2px 8px; margin-left: 15px; border-radius: 3px; font-size: 11px; font-weight: normal;">
+                        SELECTED
+                    </span>
+                </t>
+                <t t-elif="not has_selected_departments and level == 0">
+                    <span style="background-color: #A9A9A9; color: white; padding: 2px 8px; margin-left: 15px; border-radius: 3px; font-size: 11px;">
+                        ROOT
+                    </span>
+                </t>
+                <t t-elif="level == 1">
+                    <span style="background-color: #D0D0D0; padding: 1px 6px; margin-left: 10px; border-radius: 3px; font-size: 10px;">
+                        Level 1
+                    </span>
+                </t>
+                <t t-elif="level == 2">
+                    <span style="background-color: #D8D8D8; padding: 1px 6px; margin-left: 10px; border-radius: 3px; font-size: 10px;">
+                        Level 2
+                    </span>
+                </t>
+                <t t-elif="level >= 3">
+                    <span style="background-color: #E0E0E0; padding: 1px 5px; margin-left: 10px; border-radius: 2px; font-size: 9px;">
+                        Level
+                        <t t-esc="level"/>
+                    </span>
+                </t>
+
+                <!-- Position count -->
+                <span style="float: right; margin-right: 15px; color: #555; font-size: 11px;">
+                    (
+                    <t t-esc="len(current_dept.get('positions', []))"/>
+                    positions)
+                </span>
+            </td>
+        </tr>
+
+        <!-- Positions in current department -->
+        <t t-foreach="current_dept.get('positions', [])" t-as="pos">
+            <tr style="background-color: #FFFFFF;">
+                <td style="padding-left: {{ 70 + (level * 35) }}px; padding-top: 4px; padding-bottom: 4px; border: 1px solid #ddd;">
+                    <span style="color: #999; margin-right: 8px;">•</span>
+                    <t t-esc="pos.name"/>
+                    <t t-if="pos.no_of_employee == 1">
+                        <span style="color: green; margin-left: 8px; font-size: 10px;">[Filled]</span>
+                    </t>
+                    <t t-else="">
+                        <span style="color: red; margin-left: 8px; font-size: 10px;">[Empty]</span>
+                    </t>
+                </td>
+                <td style="padding: 4px; border: 1px solid #ddd;" t-esc="pos.code or ''"/>
+                <td style="padding: 4px; border: 1px solid #ddd;">
+                    <t t-if="pos.position_type == 'civil'">ملکی</t>
+                    <t t-if="pos.position_type == 'military'">نظامی</t>
+                    <t t-if="pos.position_type == 'NTA'">NTA</t>
+                </td>
+                <td style="padding: 4px; border: 1px solid #ddd;">
+                    <t t-esc="pos.rank_id.name if pos.rank_id else ''"/>
+                </td>
+                <td style="padding: 4px; border: 1px solid #ddd;" t-esc="pos.tashkil_id.name"/>
+                <td style="padding: 4px; border: 1px solid #ddd;">
+                    <t t-if="pos.no_of_employee == 1">
+                        <span style="color: green;">✓</span>
+                    </t>
+                    <t t-else="">
+                        <span style="color: red;">○</span>
+                    </t>
+                </td>
+            </tr>
+        </t>
+
+        <!-- Recursively render ALL child departments (unlimited depth) -->
+        <t t-foreach="current_dept.get('children', [])" t-as="child">
+            <t t-call="egp_hr_org_structure.unlimited_depth_chart_template">
+                <t t-set="current_dept" t-value="child"/>
+                <t t-set="level" t-value="level + 1"/>
+                <t t-set="has_selected_departments" t-value="has_selected_departments"/>
+            </t>
+        </t>
+
+        <!-- Show message if no positions and no children -->
+        <t t-if="not current_dept.get('positions') and not current_dept.get('children')">
+            <tr>
+                <td colspan="6"
+                    style="padding-left: {{ 70 + (level * 35) }}px; padding-top: 4px; padding-bottom: 4px; color: #999; font-style: italic; border: 1px solid #ddd;">
+                    <span style="color: #ccc; margin-right: 8px;">-</span>
+                    No positions in this department
+                </td>
+            </tr>
+        </t>
+    </template>
+</odoo>
