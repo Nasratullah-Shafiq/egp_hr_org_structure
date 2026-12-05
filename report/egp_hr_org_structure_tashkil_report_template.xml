@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="report_tashkil_template">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="doc">
+                    <t t-call="web.external_layout">
+
+                        <link rel="stylesheet"
+                              href="/egp_hr_org_structure/static/src/css/rtl_direction.css"/>
+
+                        <div class="page" style="font-family: Calibri;">
+
+                            <!-- Report Header -->
+                            <div class="row">
+                                <div class="col-4">
+                                    <img t-if="env.company.logo"
+                                         t-att-src="image_data_uri(env.company.logo)"
+                                         style="max-height:120px; max-width:100px;"/>
+                                </div>
+
+                                <div class="col-4 text-center">
+                                    <h5>Islamic Emirates of Afghanistan</h5>
+                                    <p t-esc="env.user.company_id.name"/>
+                                    <p>Directorate of Human Resource</p>
+                                </div>
+
+                                <div class="col-4">
+                                    <t t-set="current_lang"
+                                       t-value="env.lang or 'en_US'"/>
+
+                                    <t t-set="is_rtl_lang"
+                                       t-value="current_lang.startswith(('fa', 'ar', 'ps', 'he', 'ur'))"/>
+
+                                    <img src="/egp_hr_org_structure/static/description/eia.png"
+                                         t-att-style="'float: right;' if not is_rtl_lang else 'float: left;'"
+                                         height="120"
+                                         width="100"/>
+                                </div>
+                            </div>
+
+                            <!-- Report Title -->
+                            <div>
+                                <h2 style="font-weight: bold;
+                                           background-color: #F2F2F2;
+                                           text-align: center;">
+                                    Tashkil Report
+                                </h2>
+                            </div>
+
+                            <!-- Tashkil Information -->
+                            <table class="table table-bordered">
+                                <tbody>
+                                    <tr>
+                                        <th style="font-weight:bold; background-color:#F2F2F2;">
+                                            Tashkil Name
+                                        </th>
+                                        <td>
+                                            <t t-esc="doc.name or ''"/>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th style="font-weight:bold; background-color:#F2F2F2;">
+                                            Tashkil Year
+                                        </th>
+                                        <td>
+                                            <t t-esc="doc.creation_year or ''"/>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th style="font-weight:bold; background-color:#F2F2F2;">
+                                            Sequence Number
+                                        </th>
+                                        <td>
+                                            <t t-esc="doc.sequence_number or ''"/>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th style="font-weight:bold; background-color:#F2F2F2;">
+                                            Status
+                                        </th>
+                                        <td>
+                                            <t t-esc="doc.get_tashkil_activeness_check_label()"/>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th style="font-weight:bold; background-color:#F2F2F2;">
+                                            Description
+                                        </th>
+                                        <td>
+                                            <t t-esc="doc.description or ''"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <!-- Newly Created Departments -->
+                            <h3 style="text-align:center;">New Departments</h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Department Name</th>
+                                        <th>Code</th>
+                                        <th>Creation Year</th>
+                                        <th>Parent</th>
+                                        <th>Level</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.department_new_ids" t-as="department">
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="department.name or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="department.code or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="department.creation_year or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="department.parent_department_id.name if department.parent_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="department.court_level or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="department.get_position_status_label()"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                            <!-- Newly Created Positions -->
+                            <h3 style="text-align:center;">New Positions</h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Position Name</th>
+                                        <th>Code</th>
+                                        <th>Rank</th>
+                                        <th>Creation Year</th>
+                                        <th>Vacancies</th>
+                                        <th>Department</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.position_new_ids" t-as="position">
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="position.name or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.code or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.rank_id.name if position.rank_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.position_creation_year or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.no_to_recruit or 0"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.parent_department_id.name if position.parent_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="position.get_position_status_label()"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                            <!-- Position Department Changed -->
+                            <h3 style="text-align:center;">
+                                Position Department Changed
+                            </h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Position Name</th>
+                                        <th>Code</th>
+                                        <th>Rank</th>
+                                        <th>Creation Year</th>
+                                        <th>Previous Department</th>
+                                        <th>New Department</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.changed_department_job_positions"
+                                       t-as="change">
+
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="change.job_id.name if change.job_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.change_position_code or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.change_position_rank.name if change.change_position_rank else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.position_creation_year or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.change_position_department_id.name if change.change_position_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.parent_department_id.name if change.parent_department_id else ''"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                            <!-- Changed Departments -->
+                            <h3 style="text-align:center;">Changed Departments</h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Department Name</th>
+                                        <th>Parent</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.department_change_ids"
+                                       t-as="change">
+
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="change.change_department.name if change.change_department else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="change.parent_department_id.name if change.parent_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                Department Changed
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                            <!-- Cancelled Positions -->
+                            <h3 style="text-align:center;">Cancelled Positions</h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Position Name</th>
+                                        <th>Code</th>
+                                        <th>Rank</th>
+                                        <th>Creation Year</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.cancelled_job_positions"
+                                       t-as="cancelled">
+
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="cancelled.job_id.name if cancelled.job_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="cancelled.change_position_code or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="cancelled.rank_id.name if cancelled.rank_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="cancelled.creation_year or ''"/>
+                                            </td>
+
+                                            <td>
+                                                Inactive
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                            <!-- Cancelled Departments -->
+                            <h3 style="text-align:center;">Cancelled Departments</h3>
+
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr style="font-weight:bold; background-color:#F2F2F2;">
+                                        <th>#</th>
+                                        <th>Department Name</th>
+                                        <th>Code</th>
+                                        <th>Year</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+
+                                    <t t-foreach="doc.cancelled_department_ids"
+                                       t-as="cancelled">
+
+                                        <tr style="text-align:center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+
+                                            <t t-set="counter" t-value="counter + 1"/>
+
+                                            <td>
+                                                <t t-esc="cancelled.cancel_department_id.name if cancelled.cancel_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="cancelled.cancel_dep_code or ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="cancelled.cancel_department_id.organization_year if cancelled.cancel_department_id else ''"/>
+                                            </td>
+
+                                            <td>
+                                                <t t-esc="'Active' if cancelled.department_active else 'Inactive'"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+
+                        </div>
+
+                        <!-- Report Footer -->
+                        <div class="footer">
+                        </div>
+
+                    </t>
+                </t>
+            </t>
+        </template>
+    </data>
+</odoo>
+
+
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<odoo>-->
+<!--    <data>-->
+<!--        <template id="report_tashkil_template">-->
+<!--            <t t-call="web.html_container">-->
+<!--                <t t-foreach="docs" t-as="doc">-->
+<!--                    <t t-call="web.external_layout">-->
+<!--                        <link rel="stylesheet" href="/egp_hr_org_structure/static/src/css/rtl_direction.css"/>-->
+<!--                        <div class="page" style="font-family: Calibri;">-->
+<!--                            <div class="row">-->
+<!--                                <div class="col-4">-->
+<!--                                    <img t-if="env.company.logo"-->
+<!--                                         t-att-src="image_data_uri(env.company.logo)"-->
+<!--                                         style="max-height:120px; max-width:100px;"/>-->
+<!--                                </div>-->
+<!--                                <div class="col-4 text-center">-->
+<!--                                    <h5>Islamic Emirates of Afghanistan</h5>-->
+<!--                                    <p t-esc="env.user.company_id.name"/>-->
+<!--                                    <p>Directorate of Human Resource</p>-->
+<!--                                </div>-->
+<!--                                <div class="col-4">-->
+<!--                                    <t t-set="current_lang" t-value="env.lang or 'en_US'"/>-->
+<!--                                    <t t-set="is_rtl_lang"-->
+<!--                                       t-value="current_lang.startswith(('fa', 'ar', 'ps', 'he', 'ur'))"/>-->
+<!--                                    <img src="/egp_hr_org_structure/static/description/eia.png"-->
+<!--                                         t-att-style="'float: right;' if not is_rtl_lang else 'float: left;'"-->
+<!--                                         height="120" width="100"/>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                            <div>-->
+<!--                                <h2 style="font-weight: bold; background-color: #F2F2F2; text-align: center;">-->
+<!--                                    Tashkil Report-->
+<!--                                </h2>-->
+<!--                            </div>-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <thead>-->
+<!--                                    <tr>-->
+<!--                                        <th style="font-weight: bold; background-color: #F2F2F2;">Tashkil Name</th>-->
+<!--                                        <td>-->
+<!--                                            <t t-esc="doc.name"/>-->
+<!--                                        </td>-->
+<!--                                    </tr>-->
+<!--                                    <tr>-->
+<!--                                        <th style="font-weight: bold; background-color: #F2F2F2;">Tashkil Year</th>-->
+<!--                                        <td>-->
+<!--                                            <t t-esc="doc.creation_year"/>-->
+<!--                                        </td>-->
+<!--                                    </tr>-->
+<!--                                    <tr>-->
+<!--                                        <th style="font-weight: bold; background-color: #F2F2F2;">Sequence Number</th>-->
+<!--                                        <td>-->
+<!--                                            <t t-esc="doc.sequence_number"/>-->
+<!--                                        </td>-->
+<!--                                    </tr>-->
+<!--                                    <tr>-->
+<!--                                        <th style="font-weight: bold; background-color: #F2F2F2;">Status</th>-->
+<!--                                        <td>-->
+<!--                                            <t t-esc="doc.get_tashkil_activeness_check_label()"/>-->
+<!--                                        </td>-->
+<!--                                    </tr>-->
+<!--                                    <tr>-->
+<!--                                        <th style="font-weight: bold; background-color: #F2F2F2;">Description</th>-->
+<!--                                        <td>-->
+<!--                                            <t t-esc="doc.description"/>-->
+<!--                                        </td>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                            </table>-->
+<!--                            &lt;!&ndash; Table for newly added departments &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">New Departments</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Department Name</th>-->
+<!--                                        <th>Code</th>-->
+<!--                                        <th>Creation Year</th>-->
+<!--                                        <th>Parent</th>-->
+<!--                                        <th>Level</th>-->
+<!--                                        <th>Status</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.department_new_ids" t-as="department">-->
+<!--                                        <tr style="margin-right: 0; text-align: center;">-->
+<!--                                            <td style="margin-right: 0; text-align: center;">-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.code"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.creation_year if department.creation_year else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.parent_department_id.name if department.parent_department_id else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.court_level"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="department.get_position_status_label()"/>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+
+<!--                                </tbody>-->
+<!--                            </table>-->
+<!--                            &lt;!&ndash; Table for newly added positions &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">New Positions</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Position Name</th>-->
+<!--                                        <th>Code</th>-->
+<!--                                        <th>Rank</th>-->
+<!--                                        <th>Creation Year</th>-->
+<!--                                        <th>Vacancies</th>-->
+<!--                                        <th>Department</th>-->
+<!--                                        <th>Status</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.position_new_ids" t-as="position">-->
+<!--                                        <tr style="margin-right: 0; text-align: center;">-->
+<!--                                            <td style="margin-right: 0; text-align: center;">-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.code"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.display_rank"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.position_creation_year if position.position_creation_year else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.no_to_recruit"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.parent_department_id.name if position.parent_department_id else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="position.get_position_status_label()"/>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+<!--                                </tbody>-->
+<!--                            </table>-->
+<!--                            &lt;!&ndash; Table for Department Changed Positions &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">Position Department Changed</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Position Name</th>-->
+<!--                                        <th>Code</th>-->
+<!--                                        <th>Rank</th>-->
+<!--                                        <th>Creation Year</th>-->
+<!--                                        <th>Department</th>-->
+<!--                                        <th>New Department</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.changed_department_job_positions" t-as="change">-->
+<!--                                        <tr>-->
+<!--                                            <td style="margin-right: 0; text-align: center;">-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.job_id.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.change_position_code"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.display_change_rank"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.position_creation_year"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.change_position_department_id.name if change.change_position_department_id else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.parent_department_id.name if change.parent_department_id else ''"/>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+<!--                                </tbody>-->
+<!--                            </table>-->
+
+<!--                            &lt;!&ndash; Table for changed departments &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">Changed Departments</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Department Name</th>-->
+<!--                                        <th>Parent</th>-->
+<!--                                        <th>Status</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.department_change_ids" t-as="change">-->
+<!--                                        <tr>-->
+<!--                                            <td style="margin-right: 0; text-align: center;">-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.change_department.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="change.parent_department_id.name if change.parent_department_id else ''"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <span>Department Changed</span>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+<!--                                </tbody>-->
+<!--                            </table>-->
+
+<!--                            &lt;!&ndash; Table for Cancelled Positions &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">Cancelled Positions</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Position Name</th>-->
+<!--                                        <th>Code</th>-->
+<!--                                        <th>Rank</th>-->
+<!--                                        <th>Creation Year</th>-->
+<!--                                        <th>Status</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.cancelled_job_positions" t-as="cancelled">-->
+<!--                                        <tr>-->
+<!--                                            <td style="margin-right: 0; text-align: center;">-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.job_id.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.change_position_code"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                &lt;!&ndash;                                                <t t-esc="cancelled.get_change_position_rank_label()"/>&ndash;&gt;-->
+<!--                                                <t t-esc="cancelled.get_position_rank_label()"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.creation_year"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <span>In-active</span>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+<!--                                </tbody>-->
+<!--                            </table>-->
+
+<!--                            &lt;!&ndash; Table for Cancelled Departments &ndash;&gt;-->
+<!--                            <table class="table table-bordered table-responsive">-->
+<!--                                <h3 style="margin-right: 0; text-align: Center;">Cancelled Departments</h3>-->
+<!--                                <thead style="margin-right: 0; text-align: center;">-->
+<!--                                    <tr style="font-weight: bold; background-color: #F2F2F2;">-->
+<!--                                        <th>#</th>-->
+<!--                                        <th>Department Name</th>-->
+<!--                                        <th>Code</th>-->
+<!--                                        <th>Year</th>-->
+<!--                                        <th>Status</th>-->
+<!--                                    </tr>-->
+<!--                                </thead>-->
+<!--                                <tbody>-->
+<!--                                    <t t-set="counter" t-value="1"/>-->
+<!--                                    <t t-foreach="doc.cancelled_department_ids" t-as="cancelled">-->
+<!--                                        <tr>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="counter"/>-->
+<!--                                            </td>-->
+<!--                                            <t t-set="counter" t-value="counter+1"/>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.department_id.name"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.cancel_dep_code"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.cancel_dep_year"/>-->
+<!--                                            </td>-->
+<!--                                            <td>-->
+<!--                                                <t t-esc="cancelled.department_active and 'Active' or 'Inactive'"/>-->
+<!--                                            </td>-->
+<!--                                        </tr>-->
+<!--                                    </t>-->
+<!--                                </tbody>-->
+<!--                            </table>-->
+<!--                        </div>-->
+<!--                    </t>-->
+<!--                </t>-->
+<!--            </t>-->
+<!--            <footer>-->
+<!--                <div class="footer" style="margin-top: 600px;">-->
+<!--                </div>-->
+<!--            </footer>-->
+<!--        </template>-->
+<!--    </data>-->
+<!--</odoo>-->
