@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!--hr.work.location default data is created-->
+        <record id="hr_work_location_default_records_central" model="hr.work.location">
+            <field name="name">Kabul</field>
+            <field name="code">12</field>
+            <field name="address_id" ref="res_partner_default_records_central"/>
+        </record>
+        <record id="hr_work_location_default_records_MZ" model="hr.work.location">
+            <field name="name">Mazar</field>
+            <field name="code">13</field>
+            <field name="address_id" ref="res_partner_default_records_MZ"/>
+        </record>
+        <record id="hr_work_location_default_records_HR" model="hr.work.location">
+            <field name="name">Herat</field>
+            <field name="code">14</field>
+            <field name="address_id" ref="res_partner_default_records_HR"/>
+        </record>
+        <record id="hr_work_location_default_records_KH" model="hr.work.location">
+            <field name="name">Kandahar</field>
+            <field name="code">15</field>
+            <field name="address_id" ref="res_partner_default_records_KH"/>
+        </record>
+        <record id="hr_work_location_default_records_BM" model="hr.work.location">
+            <field name="name">Bamyan</field>
+            <field name="code">16</field>
+            <field name="address_id" ref="res_partner_default_records_BM"/>
+        </record>
+    </data>
+</odoo>
