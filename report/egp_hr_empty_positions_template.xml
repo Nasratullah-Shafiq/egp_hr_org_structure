@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="empty_position_template">
+            <t t-call="web.html_container">
+                <t t-call="web.basic_layout">
+                    <div class="page" style="font-family: Calibri;">
+
+                        <!-- HEADER -->
+                        <div class="row">
+                            <div class="col-4">
+                                <img t-if="env.company.logo"
+                                     t-att-src="image_data_uri(env.company.logo)"
+                                     style="max-height:120px; max-width:100px;"/>
+                            </div>
+                            <div class="col-4 text-center">
+                                <h5>Islamic Emirates of Afghanistan</h5>
+                                <p t-esc="env.user.company_id.name"/>
+                                <p>Directorate of Human Resource</p>
+                            </div>
+                            <div class="col-4">
+                                <t t-set="current_lang" t-value="env.lang or 'en_US'"/>
+                                <t t-set="is_rtl_lang"
+                                   t-value="current_lang.startswith(('fa', 'ar', 'ps', 'he', 'ur'))"/>
+                                <img src="/egp_hr_org_structure/static/description/eia.png"
+                                     t-att-style="'float: right;' if not is_rtl_lang else 'float: left;'"
+                                     height="120" width="100"/>
+                            </div>
+                        </div>
+
+                        <!-- TITLE -->
+                        <h2 style="text-align:center; background:#F2F2F2;">
+                            Empty Position Report
+                        </h2>
+
+                        <div style="page-break-inside: avoid; margin-bottom: 20px;">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">#</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">Position Name</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">Code</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">Position Type</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">Rank</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">Department</th>
+                                        <th style="font-weight: bold; background-color: #F2F2F2;">No_of_employee</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-set="counter" t-value="1"/>
+                                    <t t-foreach="docs" t-as="position">
+                                        <tr style="margin-right: 0; text-align: center;">
+                                            <td>
+                                                <t t-esc="counter"/>
+                                            </td>
+                                            <t t-set="counter" t-value="counter+1"/>
+                                            <td>
+                                                <t t-esc="position.name"/>
+                                            </td>
+                                            <td>
+                                                <t t-esc="position.code"/>
+                                            </td>
+                                            <td>
+                                                <t t-set="current_lang" t-value="env.lang or 'en_US'"/>
+                                                <t t-set="is_rtl"
+                                                   t-value="current_lang.startswith(('fa', 'ar', 'ps', 'he', 'ur'))"/>
+                                                <t t-if="is_rtl">
+                                                    <t t-esc="position.get_position_type_label()"/>
+                                                </t>
+                                                <t t-else="">
+                                                    <t t-esc="position.position_type or ''"/>
+                                                </t>
+                                            </td>
+                                            <td>
+                                                <t t-esc="position.rank_id.name if position.rank_id else ''"/>
+                                            </td>
+                                            <td>
+                                                <t t-esc="position.department_id.name if position.department_id else ''"/>
+                                            </td>
+                                            <td>
+                                                <t t-esc="position.no_of_employee"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </t>
+            </t>
+
+        </template>
+    </data>
+</odoo>
