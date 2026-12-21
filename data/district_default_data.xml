@@ -1,0 +1,1673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- ===================== -->
+    <!-- Badakhshan Province -->
+    <!-- ===================== -->
+    <record id="district_arghanj_khwa" model="districts">
+        <field name="name">Arghanj Khwa</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_badakhshan_kishm" model="districts">
+        <field name="name">Kishm</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <record id="district_badakhshan_shiki" model="districts">
+        <field name="name">Shiki</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <record id="district_badakhshan_yawan" model="districts">
+        <field name="name">Yawan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <record id="district_badakhshan_karan_wa_manjan" model="districts">
+        <field name="name">Karan wa Manjan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <record id="district_badakhshan_zebak" model="districts">
+        <field name="name">Zebak</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <record id="district_badakhshan_darwaz_e_payin" model="districts">
+        <field name="name">Darwaz-e Payin</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_argo" model="districts">
+        <field name="name">Argo</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_baharak" model="districts">
+        <field name="name">Baharak</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_darayim" model="districts">
+        <field name="name">Darayim</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_darwaz" model="districts">
+        <field name="name">Darwaz</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_darwazi_bala" model="districts">
+        <field name="name">Darwazi Bala</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_fayzabad" model="districts">
+        <field name="name">Fayzabad</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_ishkashim" model="districts">
+        <field name="name">Ishkashim</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_jurm" model="districts">
+        <field name="name">Jurm</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_khash" model="districts">
+        <field name="name">Khash</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_khwahan" model="districts">
+        <field name="name">Khwahan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_kohistan" model="districts">
+        <field name="name">Kohistan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_kuf_ab" model="districts">
+        <field name="name">Kuf Ab</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_ragh" model="districts">
+        <field name="name">Ragh</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_raghistan" model="districts">
+        <field name="name">Raghistan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_shahr_e_buzurg" model="districts">
+        <field name="name">Shahr-e Buzurg</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_shughnan" model="districts">
+        <field name="name">Shughnan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_shuhada" model="districts">
+        <field name="name">Shuhada</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_tagab" model="districts">
+        <field name="name">Tagab</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_tishkan" model="districts">
+        <field name="name">Tishkan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_wakhan" model="districts">
+        <field name="name">Wakhan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_warduj" model="districts">
+        <field name="name">Warduj</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_yamgan" model="districts">
+        <field name="name">Yamgan</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+    <record id="district_yaftal_sufla" model="districts">
+        <field name="name">Yaftal Sufla</field>
+        <field name="province_id" ref="state_af_badakhshan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Badghis Province -->
+    <!-- ===================== -->
+    <record id="district_ab_kamari" model="districts">
+        <field name="name">Ab Kamari</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+    <record id="district_bala_murghab" model="districts">
+        <field name="name">Bala Murghab</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+    <record id="district_ghormach" model="districts">
+        <field name="name">Ghormach</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+    <record id="district_jawand" model="districts">
+        <field name="name">Jawand</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+    <record id="district_muqur_badghis" model="districts">
+        <field name="name">Muqur</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+    <record id="district_qadis" model="districts">
+        <field name="name">Qadis</field>
+        <field name="province_id" ref="state_af_badghis"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Baghlan Province -->
+    <!-- ===================== -->
+    <record id="district_baghlan_e_jadid" model="districts">
+        <field name="name">Baghlan-e Jadid</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_burka" model="districts">
+        <field name="name">Burka</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_dahana_e_ghori" model="districts">
+        <field name="name">Dahana-e Ghori</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_deh_salah" model="districts">
+        <field name="name">Deh Salah</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_doshi" model="districts">
+        <field name="name">Doshi</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_farang_wa_gharu" model="districts">
+        <field name="name">Farang wa Gharu</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_guzargah_e_nur" model="districts">
+        <field name="name">Guzargah-e Nur</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_khenjan" model="districts">
+        <field name="name">Khenjan</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_khost_wa_fereng" model="districts">
+        <field name="name">Khost wa Fereng</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_nahrin" model="districts">
+        <field name="name">Nahrin</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_pul_e_hisar" model="districts">
+        <field name="name">Pul-e Hisar</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_pul_e_khumri" model="districts">
+        <field name="name">Pul-e Khumri</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+    <record id="district_tala_wa_barfak" model="districts">
+        <field name="name">Tala wa Barfak</field>
+        <field name="province_id" ref="state_af_baghlan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Balkh Province -->
+    <!-- ===================== -->
+    <record id="district_balkh" model="districts">
+        <field name="name">Balkh</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_chahar_bolak" model="districts">
+        <field name="name">Chahar Bolak</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_chahar_kint" model="districts">
+        <field name="name">Chahar Kint</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_chimtal" model="districts">
+        <field name="name">Chimtal</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_dawlatabad_balkh" model="districts">
+        <field name="name">Dawlatabad</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_dehdadi" model="districts">
+        <field name="name">Dehdadi</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_kaldar" model="districts">
+        <field name="name">Kaldar</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_khulm" model="districts">
+        <field name="name">Khulm</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_marmul" model="districts">
+        <field name="name">Marmul</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_nahr_e_shahi" model="districts">
+        <field name="name">Nahr-e Shahi</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_sholgara" model="districts">
+        <field name="name">Sholgara</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_shortepa" model="districts">
+        <field name="name">Shortepa</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+    <record id="district_zari" model="districts">
+        <field name="name">Zari</field>
+        <field name="province_id" ref="state_af_balkh"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Bamyan -->
+    <!-- ===================== -->
+    <record id="district_bamyan" model="districts">
+        <field name="name">Bamyan</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_kahmard" model="districts">
+        <field name="name">Kahmard</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_panjab" model="districts">
+        <field name="name">Panjab</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_sayghan" model="districts">
+        <field name="name">Sayghan</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_shibar" model="districts">
+        <field name="name">Shibar</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_waras" model="districts">
+        <field name="name">Waras</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_yakawlang" model="districts">
+        <field name="name">Yakawlang</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+    <record id="district_yakawlang_e_bala" model="districts">
+        <field name="name">Yakawlang-e Bala</field>
+        <field name="province_id" ref="state_af_bamyan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Daykundi Province -->
+    <!-- ===================== -->
+    <record id="district_gizab_daykundi" model="districts">
+        <field name="name">Gizab</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_ishtarlay" model="districts">
+        <field name="name">Ishtarlay</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_kajran" model="districts">
+        <field name="name">Kajran</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_khedir" model="districts">
+        <field name="name">Khedir</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_miramor" model="districts">
+        <field name="name">Miramor</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_nili" model="districts">
+        <field name="name">Nili</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_sang_e_takht" model="districts">
+        <field name="name">Sang-e Takht</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+    <record id="district_shahristan" model="districts">
+        <field name="name">Shahristan</field>
+        <field name="province_id" ref="state_af_dykundi"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Farah Province -->
+    <!-- ===================== -->
+    <record id="district_farah_anar_dara" model="districts">
+        <field name="name">Anar Dara</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_bakwa" model="districts">
+        <field name="name">Bakwa</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_bala_buluk" model="districts">
+        <field name="name">Bala Buluk</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_farah" model="districts">
+        <field name="name">Farah</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_gulistan" model="districts">
+        <field name="name">Gulistan</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_khak_e_safid" model="districts">
+        <field name="name">Khak-e Safid</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_lash_wa_juwayn" model="districts">
+        <field name="name">Lash wa Juwayn</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_pur_chaman" model="districts">
+        <field name="name">Pur Chaman</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+    <record id="district_farah_shib_koh" model="districts">
+        <field name="name">Shib Koh</field>
+        <field name="province_id" ref="state_af_farrah"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Faryab Province -->
+    <!-- ===================== -->
+    <record id="district_faryab_almar" model="districts">
+        <field name="name">Almar</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_andkhoy" model="districts">
+        <field name="name">Andkhoy</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_bilchiragh" model="districts">
+        <field name="name">Bilchiragh</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_dawlatabad" model="districts">
+        <field name="name">Dawlatabad</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_garziwan" model="districts">
+        <field name="name">Garziwan</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_khani_chahar_bagh" model="districts">
+        <field name="name">Khani Chahar Bagh</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_khwaja_sabz_posh" model="districts">
+        <field name="name">Khwaja Sabz Posh</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_kohistan" model="districts">
+        <field name="name">Kohistan</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_maymana" model="districts">
+        <field name="name">Maymana</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_pashtun_kot" model="districts">
+        <field name="name">Pashtun Kot</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_qaramqol" model="districts">
+        <field name="name">Qaramqol</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_qurghan" model="districts">
+        <field name="name">Qurghan</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+    <record id="district_faryab_shirintagab" model="districts">
+        <field name="name">Shirintagab</field>
+        <field name="province_id" ref="state_af_faryab"/>
+    </record>
+
+
+    <!-- ===================== -->
+    <!-- Ghazni Province -->
+    <!-- ===================== -->
+    <record id="district_ghazni_ab_band" model="districts">
+        <field name="name">Ab Band</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_andar" model="districts">
+        <field name="name">Andar</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_deh_yak" model="districts">
+        <field name="name">Deh Yak</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_gelan" model="districts">
+        <field name="name">Gelan</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_ghazni" model="districts">
+        <field name="name">Ghazni</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_giro" model="districts">
+        <field name="name">Giro</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_jaghori" model="districts">
+        <field name="name">Jaghori</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_khogyani" model="districts">
+        <field name="name">Khogyani</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_malistan" model="districts">
+        <field name="name">Malistan</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_muqur" model="districts">
+        <field name="name">Muqur</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_nawa" model="districts">
+        <field name="name">Nawa</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_nawur" model="districts">
+        <field name="name">Nawur</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_rashidan" model="districts">
+        <field name="name">Rashidan</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_waghaz" model="districts">
+        <field name="name">Waghaz</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+    <record id="district_ghazni_zana_khan" model="districts">
+        <field name="name">Zana Khan</field>
+        <field name="province_id" ref="state_af_ghazni"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Ghor Province -->
+    <!-- ===================== -->
+    <record id="district_ghor_chaghcharan" model="districts">
+        <field name="name">Feroz koh</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_chahar_sada" model="districts">
+        <field name="name">Chahar Sada</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+
+    <record id="district_ghor_murghab" model="districts">
+        <field name="name">Murghab</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_dawlatyar" model="districts">
+        <field name="name">Dawlatyar</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_du_layna" model="districts">
+        <field name="name">Du Layna</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_lal_wa_sarjangal" model="districts">
+        <field name="name">Lal wa Sarjangal</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_pasaband" model="districts">
+        <field name="name">Pasaband</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_saghar" model="districts">
+        <field name="name">Saghar</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_shahrak" model="districts">
+        <field name="name">Shahrak</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_taywara" model="districts">
+        <field name="name">Taywara</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+    <record id="district_ghor_tulak" model="districts">
+        <field name="name">Tulak</field>
+        <field name="province_id" ref="state_af_ghor"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Helmand Province -->
+    <!-- ===================== -->
+    <record id="district_helmand_baghran" model="districts">
+        <field name="name">Baghran</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_dishu" model="districts">
+        <field name="name">Dishu</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_garmsir" model="districts">
+        <field name="name">Garmsir</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_kajaki" model="districts">
+        <field name="name">Kajaki</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_khanashin" model="districts">
+        <field name="name">Khanashin</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_lashkar_gah" model="districts">
+        <field name="name">Lashkar Gah</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_musa_qala" model="districts">
+        <field name="name">Musa Qala</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_nad_ali" model="districts">
+        <field name="name">Nad Ali</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_nahr_e_saraj" model="districts">
+        <field name="name">Nahr-e Saraj</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_nawzad" model="districts">
+        <field name="name">Nawzad</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_sangin" model="districts">
+        <field name="name">Sangin</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+    <record id="district_helmand_washer" model="districts">
+        <field name="name">Washer</field>
+        <field name="province_id" ref="state_af_helmand"/>
+    </record>
+
+
+    <!-- ===================== -->
+    <!-- Herat Province -->
+    <!-- ===================== -->
+    <record id="district_herat_adraskan" model="districts">
+        <field name="name">Adraskan</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_chishti_sharif" model="districts">
+        <field name="name">Chishti Sharif</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_farsi" model="districts">
+        <field name="name">Farsi</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_ghoryan" model="districts">
+        <field name="name">Ghoryan</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_gulran" model="districts">
+        <field name="name">Gulran</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_guzara" model="districts">
+        <field name="name">Guzara</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_herat" model="districts">
+        <field name="name">Herat</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_injil" model="districts">
+        <field name="name">Injil</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_karukh" model="districts">
+        <field name="name">Karukh</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_kohsan" model="districts">
+        <field name="name">Kohsan</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_kushk" model="districts">
+        <field name="name">Kushk</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_kushk_e_kuhna" model="districts">
+        <field name="name">Kushk-e Kuhna</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_obeh" model="districts">
+        <field name="name">Obeh</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_pashtun_zarghun" model="districts">
+        <field name="name">Pashtun Zarghun</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_shindand" model="districts">
+        <field name="name">Shindand</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+    <record id="district_herat_zinda_jan" model="districts">
+        <field name="name">Zinda Jan</field>
+        <field name="province_id" ref="state_af_herat"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Jowzjan Province -->
+    <!-- ===================== -->
+    <record id="district_jowzjan_aqcha" model="districts">
+        <field name="name">Aqcha</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_darzab" model="districts">
+        <field name="name">Darzab</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_fayzabad" model="districts">
+        <field name="name">Fayzabad</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_khwaja_du_koh" model="districts">
+        <field name="name">Khwaja Du Koh</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_mardyan" model="districts">
+        <field name="name">Mardyan</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_mingajik" model="districts">
+        <field name="name">Mingajik</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_qarqin" model="districts">
+        <field name="name">Qarqin</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_sheberghan" model="districts">
+        <field name="name">Sheberghan</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+    <record id="district_jowzjan_khanaqah" model="districts">
+        <field name="name">Khanaqah</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+
+    <record id="district_jowzjan_khamab" model="districts">
+        <field name="name">Khamab</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+
+    <record id="district_jowzjan_fayzabad" model="districts">
+        <field name="name">Fayzabad</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+
+    <record id="district_jowzjan_qosh_tepa" model="districts">
+        <field name="name">Qosh Tepa</field>
+        <field name="province_id" ref="state_af_jowzjan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Kabul Province -->
+    <!-- ===================== -->
+    <record id="district_kabul_bagrami" model="districts">
+        <field name="name">Bagrami</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_char_asyab" model="districts">
+        <field name="name">Char Asyab</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_deh_sabz" model="districts">
+        <field name="name">Deh Sabz</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_farza" model="districts">
+        <field name="name">Farza</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_guldara" model="districts">
+        <field name="name">Guldara</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_kabul" model="districts">
+        <field name="name">Kabul</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_kalakan" model="districts">
+        <field name="name">Kalakan</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_mir_bacha_kot" model="districts">
+        <field name="name">Mir Bacha Kot</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_mussahi" model="districts">
+        <field name="name">Mussahi</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_paghman" model="districts">
+        <field name="name">Paghman</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_qarabagh" model="districts">
+        <field name="name">Qarabagh</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_shakardara" model="districts">
+        <field name="name">Shakardara</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+    <record id="district_kabul_surobi" model="districts">
+        <field name="name">Surobi</field>
+        <field name="province_id" ref="state_af_kabul"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Kandahar Province -->
+    <!-- ===================== -->
+    <record id="district_kandahar_arghandab" model="districts">
+        <field name="name">Arghandab</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_daman" model="districts">
+        <field name="name">Daman</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_dand" model="districts">
+        <field name="name">Dand</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_ghorak" model="districts">
+        <field name="name">Ghorak</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_kandahar" model="districts">
+        <field name="name">Kandahar</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_khakrez" model="districts">
+        <field name="name">Khakrez</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_maiwand" model="districts">
+        <field name="name">Maiwand</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_maruf" model="districts">
+        <field name="name">Maruf</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_miyanishin" model="districts">
+        <field name="name">Miyanishin</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_nesh" model="districts">
+        <field name="name">Nesh</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_panjwayi" model="districts">
+        <field name="name">Panjwayi</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_reg" model="districts">
+        <field name="name">Reg</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_shah_wali_kot" model="districts">
+        <field name="name">Shah Wali Kot</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_spin_boldak" model="districts">
+        <field name="name">Spin Boldak</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+    <record id="district_kandahar_zheray" model="districts">
+        <field name="name">Zheray</field>
+        <field name="province_id" ref="state_af_kandahar"/>
+    </record>
+
+
+    <!-- ===================== -->
+    <!-- Kapisa Province -->
+    <!-- ===================== -->
+    <record id="district_kapisa_alasay" model="districts">
+        <field name="name">Alasay</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_hesa_e_awal_kohistan" model="districts">
+        <field name="name">Hesa-e Awal Kohistan</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_hesa_e_duwum_kohistan" model="districts">
+        <field name="name">Hesa-e Duwum Kohistan</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_kohband" model="districts">
+        <field name="name">Kohband</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_mahmud_e_raqi" model="districts">
+        <field name="name">Mahmud-e Raqi</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_nijrab" model="districts">
+        <field name="name">Nijrab</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+    <record id="district_kapisa_tagab" model="districts">
+        <field name="name">Tagab</field>
+        <field name="province_id" ref="state_af_kapisa"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Khost Province -->
+    <!-- ===================== -->
+    <record id="district_khost_bak" model="districts">
+        <field name="name">Bak</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_gurbuz" model="districts">
+        <field name="name">Gurbuz</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_jaji_maidan" model="districts">
+        <field name="name">Jaji Maidan</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_khost" model="districts">
+        <field name="name">Khost</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_mandozai" model="districts">
+        <field name="name">Mandozai</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_musa_khel" model="districts">
+        <field name="name">Musa Khel</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_nadir_shah_kot" model="districts">
+        <field name="name">Nadir Shah Kot</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_qalandar" model="districts">
+        <field name="name">Qalandar</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_sabari" model="districts">
+        <field name="name">Sabari</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+    <record id="district_khost_shamal" model="districts">
+        <field name="name">Shamal</field>
+        <field name="province_id" ref="state_af_khost"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Kunar Province -->
+    <!-- ===================== -->
+    <record id="district_kunar_asadabad" model="districts">
+        <field name="name">Asadabad</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_bar_kunar" model="districts">
+        <field name="name">Bar Kunar</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_chapa_dara" model="districts">
+        <field name="name">Chapa Dara</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_dangam" model="districts">
+        <field name="name">Dangam</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_dara_e_pech" model="districts">
+        <field name="name">Dara-e Pech</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_ghaziabad" model="districts">
+        <field name="name">Ghaziabad</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_khas_kunar" model="districts">
+        <field name="name">Khas Kunar</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_marawara" model="districts">
+        <field name="name">Marawara</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_narang" model="districts">
+        <field name="name">Narang</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_nurgal" model="districts">
+        <field name="name">Nurgal</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_shigal" model="districts">
+        <field name="name">Shigal</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_sirkanay" model="districts">
+        <field name="name">Sirkanay</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+    <record id="district_kunar_wata_pur" model="districts">
+        <field name="name">Wata Pur</field>
+        <field name="province_id" ref="state_af_kunar"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Kunduz Province -->
+    <!-- ===================== -->
+    <record id="district_kunduz_ali_abad" model="districts">
+        <field name="name">Ali Abad</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_archi" model="districts">
+        <field name="name">Archi</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_chahar_dara" model="districts">
+        <field name="name">Chahar Dara</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_imam_sahib" model="districts">
+        <field name="name">Imam Sahib</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_khan_abad" model="districts">
+        <field name="name">Khan Abad</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_kunduz" model="districts">
+        <field name="name">Kunduz</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+    <record id="district_kunduz_qala_e_zal" model="districts">
+        <field name="name">Qala-e Zal</field>
+        <field name="province_id" ref="state_af_kunduz"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Laghman Province -->
+    <!-- ===================== -->
+    <record id="district_laghman_alingar" model="districts">
+        <field name="name">Alingar</field>
+        <field name="province_id" ref="state_af_laghman"/>
+    </record>
+    <record id="district_laghman_alishing" model="districts">
+        <field name="name">Alishing</field>
+        <field name="province_id" ref="state_af_laghman"/>
+    </record>
+    <record id="district_laghman_dawlat_shah" model="districts">
+        <field name="name">Dawlat Shah</field>
+        <field name="province_id" ref="state_af_laghman"/>
+    </record>
+    <record id="district_laghman_mehterlam" model="districts">
+        <field name="name">Mehterlam</field>
+        <field name="province_id" ref="state_af_laghman"/>
+    </record>
+    <record id="district_laghman_qargayi" model="districts">
+        <field name="name">Qargayi</field>
+        <field name="province_id" ref="state_af_laghman"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Logar Province -->
+    <!-- ===================== -->
+    <record id="district_logar_azra" model="districts">
+        <field name="name">Azra</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+    <record id="district_logar_baraki_barak" model="districts">
+        <field name="name">Baraki Barak</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+    <record id="district_logar_charkh" model="districts">
+        <field name="name">Charkh</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+    <record id="district_logar_kharwar" model="districts">
+        <field name="name">Kharwar</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+    <record id="district_logar_mohammad_agha" model="districts">
+        <field name="name">Mohammad Agha</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+    <record id="district_logar_pul_e_alam" model="districts">
+        <field name="name">Pul-e Alam</field>
+        <field name="province_id" ref="state_af_logar"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Nangarhar Province -->
+    <!-- ===================== -->
+    <record id="district_nangarhar_achin" model="districts">
+        <field name="name">Achin</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_bati_kot" model="districts">
+        <field name="name">Bati Kot</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_behsud" model="districts">
+        <field name="name">Behsud</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_chaparhar" model="districts">
+        <field name="name">Chaparhar</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_dara_e_nur" model="districts">
+        <field name="name">Dara-e Nur</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_deh_bala" model="districts">
+        <field name="name">Deh Bala</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_dur_baba" model="districts">
+        <field name="name">Dur Baba</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_goshta" model="districts">
+        <field name="name">Goshta</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_hisarak" model="districts">
+        <field name="name">Hisarak</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_jalalabad" model="districts">
+        <field name="name">Jalalabad</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_kama" model="districts">
+        <field name="name">Kama</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_khogyani" model="districts">
+        <field name="name">Khogyani</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_kot" model="districts">
+        <field name="name">Kot</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_lal_pur" model="districts">
+        <field name="name">Lal Pur</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_momand_dara" model="districts">
+        <field name="name">Momand Dara</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_nazyan" model="districts">
+        <field name="name">Nazyan</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_pachir_wa_agam" model="districts">
+        <field name="name">Pachir wa Agam</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_rodat" model="districts">
+        <field name="name">Rodat</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_sherzad" model="districts">
+        <field name="name">Sherzad</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+    <record id="district_nangarhar_shinwar" model="districts">
+        <field name="name">Shinwar</field>
+        <field name="province_id" ref="state_af_nangarhar"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Nimroz Province -->
+    <!-- ===================== -->
+    <record id="district_nimroz_chakhansur" model="districts">
+        <field name="name">Chakhansur</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+    <record id="district_nimroz_chahar_burjak" model="districts">
+        <field name="name">Chahar Burjak</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+    <record id="district_nimroz_delaram" model="districts">
+        <field name="name">Delaram</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+    <record id="district_nimroz_kang" model="districts">
+        <field name="name">Kang</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+    <record id="district_nimroz_khash_rod" model="districts">
+        <field name="name">Khash Rod</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+    <record id="district_nimroz_zaranj" model="districts">
+        <field name="name">Zaranj</field>
+        <field name="province_id" ref="state_af_nimroz"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Nuristan Province -->
+    <!-- ===================== -->
+    <record id="district_nuristan_barg_e_matal" model="districts">
+        <field name="name">Barg-e Matal</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_du_ab" model="districts">
+        <field name="name">Du Ab</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_kamdesh" model="districts">
+        <field name="name">Kamdesh</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_mandol" model="districts">
+        <field name="name">Mandol</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_nurgaram" model="districts">
+        <field name="name">Nurgaram</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_parun" model="districts">
+        <field name="name">Parun</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_wama" model="districts">
+        <field name="name">Wama</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+    <record id="district_nuristan_waygal" model="districts">
+        <field name="name">Waygal</field>
+        <field name="province_id" ref="state_af_nuristan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Paktia Province -->
+    <!-- ===================== -->
+    <record id="district_paktia_ahmad_abad" model="districts">
+        <field name="name">Ahmad Abad</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_chamkani" model="districts">
+        <field name="name">Chamkani</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_dand_wa_patan" model="districts">
+        <field name="name">Dand wa Patan</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_gardez" model="districts">
+        <field name="name">Gardez</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_jaji" model="districts">
+        <field name="name">Jaji</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_lazha_mangal" model="districts">
+        <field name="name">Lazha Mangal</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_mirzaka" model="districts">
+        <field name="name">Mirzaka</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_sayed_karam" model="districts">
+        <field name="name">Sayed Karam</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_shawak" model="districts">
+        <field name="name">Shawak</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+    <record id="district_paktia_zurmat" model="districts">
+        <field name="name">Zurmat</field>
+        <field name="province_id" ref="state_af_paktia"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Paktika Province -->
+    <!-- ===================== -->
+    <record id="district_paktika_argun" model="districts">
+        <field name="name">Urgun</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_barmal" model="districts">
+        <field name="name">Barmal</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_sarobi" model="districts">
+        <field name="name">Sarobi</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_ziruk" model="districts">
+        <field name="name">Ziruk</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_omna" model="districts">
+        <field name="name">Omna</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_dila_khushamond" model="districts">
+        <field name="name">Dila wa Khushamond</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_zarghun_shar" model="districts">
+        <field name="name">Zarghun Shar / Khairkot</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_sar_hawza" model="districts">
+        <field name="name">Sar Hawza</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_mata_khan" model="districts">
+        <field name="name">Mata Khan</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_terwa" model="districts">
+        <field name="name">Terwa</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_giyan" model="districts">
+        <field name="name">Giyan</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_nika" model="districts">
+        <field name="name">Nika</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_waza_khwah" model="districts">
+        <field name="name">Waza Khwah</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_gomal" model="districts">
+        <field name="name">Gomal</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <record id="district_paktika_sharan" model="districts">
+        <field name="name">Sharan</field>
+        <field name="province_id" ref="state_af_paktika"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Panjshir Province -->
+    <!-- ===================== -->
+    <record id="district_panjshir_anaba" model="districts">
+        <field name="name">Anaba</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_bazarak" model="districts">
+        <field name="name">Bazarak</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_dara" model="districts">
+        <field name="name">Dara</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_hesa_e_awal" model="districts">
+        <field name="name">Hesa-e Awal</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_hesa_e_duwum" model="districts">
+        <field name="name">Hesa-e Duwum</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_khenj" model="districts">
+        <field name="name">Khenj</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_paryan" model="districts">
+        <field name="name">Paryan</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_rokha" model="districts">
+        <field name="name">Rokha</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+    <record id="district_panjshir_shotul" model="districts">
+        <field name="name">Shotul</field>
+        <field name="province_id" ref="state_af_panjshir"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Parwan Province -->
+    <!-- ===================== -->
+    <record id="district_parwan_bagram" model="districts">
+        <field name="name">Bagram</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_charikar" model="districts">
+        <field name="name">Charikar</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_ghorband" model="districts">
+        <field name="name">Ghorband</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_jabal_saraj" model="districts">
+        <field name="name">Jabal Saraj</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_kohistan" model="districts">
+        <field name="name">Kohistan</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_salang" model="districts">
+        <field name="name">Salang</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_sayd_khel" model="districts">
+        <field name="name">Sayd Khel</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_shekh_ali" model="districts">
+        <field name="name">Shekh Ali</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_shinwari" model="districts">
+        <field name="name">Shinwari</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+    <record id="district_parwan_surkh_parsa" model="districts">
+        <field name="name">Surkh Parsa</field>
+        <field name="province_id" ref="state_af_parwan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Samangan Province -->
+    <!-- ===================== -->
+    <record id="district_samangan_aybak" model="districts">
+        <field name="name">Aybak</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+    <record id="district_samangan_dara_e_suf_bala" model="districts">
+        <field name="name">Dara-e Suf Bala</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+    <record id="district_samangan_dara_e_suf_payin" model="districts">
+        <field name="name">Dara-e Suf Payin</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+    <record id="district_samangan_hazrat_e_sultan" model="districts">
+        <field name="name">Hazrat-e Sultan</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+    <record id="district_samangan_khuram_wa_sarbagh" model="districts">
+        <field name="name">Khuram wa Sarbagh</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+    <record id="district_samangan_ruyi_du_ab" model="districts">
+        <field name="name">Ruyi Du Ab</field>
+        <field name="province_id" ref="state_af_samangan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Sar-e Pol Province -->
+    <!-- ===================== -->
+    <record id="district_sar_e_pol_sozma_qala" model="districts">
+        <field name="name">Sozma Qala</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_balkhab" model="districts">
+        <field name="name">Balkhab</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_gosfandi" model="districts">
+        <field name="name">Gosfandi</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_kohistanat" model="districts">
+        <field name="name">Kohistanat</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_sangcharak" model="districts">
+        <field name="name">Sangcharak</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_sar_e_pol" model="districts">
+        <field name="name">Sar-e Pol</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+    <record id="district_sar_e_pol_sayad" model="districts">
+        <field name="name">Sayad</field>
+        <field name="province_id" ref="state_af_sarepol"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Takhar Province -->
+    <!-- ===================== -->
+    <record id="district_takhar_baharak" model="districts">
+        <field name="name">Baharak</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_bangi" model="districts">
+        <field name="name">Bangi</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_chah_ab" model="districts">
+        <field name="name">Chah Ab</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_darqad" model="districts">
+        <field name="name">Darqad</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_dasht_e_qala" model="districts">
+        <field name="name">Dasht-e Qala</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_farkhar" model="districts">
+        <field name="name">Farkhar</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_chal" model="districts">
+        <field name="name">Chal</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_hazar_sumuch" model="districts">
+        <field name="name">Hazar Sumuch</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_ishkamish" model="districts">
+        <field name="name">Ishkamish</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_kalafgan" model="districts">
+        <field name="name">Kalafgan</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_khwaja_bahauddin" model="districts">
+        <field name="name">Khwaja Bahauddin</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_khwaja_ghar" model="districts">
+        <field name="name">Khwaja Ghar</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_namak_ab" model="districts">
+        <field name="name">Namak Ab</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_rustaq" model="districts">
+        <field name="name">Rustaq</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_taloqan" model="districts">
+        <field name="name">Taloqan</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_warsaj" model="districts">
+        <field name="name">Warsaj</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+    <record id="district_takhar_yangi_qala" model="districts">
+        <field name="name">Yangi Qala</field>
+        <field name="province_id" ref="state_af_takhar"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- State of Uruzgan Province -->
+    <!-- ===================== -->
+
+    <record id="district_uruzgan_chora" model="districts">
+        <field name="name">Chora</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_dehrawud" model="districts">
+        <field name="name">Dehrawud</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_gizab" model="districts">
+        <field name="name">Gizab</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_khas_uruzgan" model="districts">
+        <field name="name">Khas Uruzgan</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_tarin_kot" model="districts">
+        <field name="name">Tarin Kot</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_kandahar_shah_wali_kot" model="districts">
+        <field name="name">Shah Wali Kot</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_chinartu" model="districts">
+        <field name="name">Chinartu (Chinar To)</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+    <record id="district_uruzgan_charchino" model="districts">
+        <field name="name">Charchino</field>
+        <field name="province_id" ref="state_af_urozgan"/>
+    </record>
+
+    <!-- ===================== -->
+    <!-- Wardak Province -->
+    <!-- ===================== -->
+    <record id="district_wardak_markaz_e_behsud" model="districts">
+        <field name="name">Markaz-e Behsud</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_sayed_abad" model="districts">
+        <field name="name">Sayed Abad</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_chak" model="districts">
+        <field name="name">Chak</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_day_mirdad" model="districts">
+        <field name="name">Day Mirdad</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_hesa_e_awal_behsud" model="districts">
+        <field name="name">Hesa-e Awal Behsud</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_jaghatu" model="districts">
+        <field name="name">Jaghatu</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_jalrez" model="districts">
+        <field name="name">Jalrez</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <record id="district_wardak_markaz_e_wardak" model="districts">
+        <field name="name">Markaz-e Wardak</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+
+    <record id="district_wardak_nirkh" model="districts">
+        <field name="name">Nirkh</field>
+        <field name="province_id" ref="state_af_wardak"/>
+    </record>
+    <!-- ===================== -->
+    <!-- Zabul Province -->
+    <!-- ===================== -->
+    <record id="district_zabul_arghandab" model="districts">
+        <field name="name">Arghandab</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_atghar" model="districts">
+        <field name="name">Atghar</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_day_chopan" model="districts">
+        <field name="name">Day Chopan</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_kakar" model="districts">
+        <field name="name">Kakar</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_mizan" model="districts">
+        <field name="name">Mizan</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_nawbahar" model="districts">
+        <field name="name">Nawbahar</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_qalat" model="districts">
+        <field name="name">Qalat</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_shah_joy" model="districts">
+        <field name="name">Shah Joy</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_shamulzai" model="districts">
+        <field name="name">Shamulzai</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+    <record id="district_zabul_shahr_e_safa" model="districts">
+        <field name="name">Shahr-e-Safa</field>
+        <field name="province_id" ref="state_af_zabul"/>
+    </record>
+</odoo>
