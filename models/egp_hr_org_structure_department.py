@@ -19,7 +19,7 @@ class InheritedDepartment(models.Model):
         ('military', 'نظامی'),
     ], default='administrative', string='Department Type')
     department_province = fields.Many2one('res.country.state', string='Province', ondelete='cascade', required=True)
-    department_district = fields.Many2one('districts', string='District')
+    department_district = fields.Many2one('employee.district', string='District',)
     Department_status = fields.Selection([
         ('newly_created', 'Newly Created Department'),
         ('changed', 'Changed Department'),
@@ -45,30 +45,6 @@ class InheritWorkLocation(models.Model):
 
     code = fields.Char(string='Code')
 
-
-class CountryState(models.Model):
-    _inherit = 'res.country.state'
-
-    name = fields.Char(
-        string='State Name',
-        required=True,
-        translate=True
-    )
-
-    district_ids = fields.One2many(
-        'districts',
-        'province_id',
-        string='Districts',
-        required=True
-    )
-
-
-class Districts(models.Model):
-    _name = 'districts'
-    _description = 'Employee District'
-
-    name = fields.Char(string='District', translate=True)
-    province_id = fields.Many2one('res.country.state', string='Province', ondelete='cascade', required=True)
 
 
 class JobTitle(models.Model):
