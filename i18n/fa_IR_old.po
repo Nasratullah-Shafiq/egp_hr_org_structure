@@ -3359,12 +3359,12 @@ msgstr "تنظیمات پیکربندی"
 #: model:ir.ui.menu,name:hr.menu_human_resources_configuration
 #: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 msgid "Configuration"
-msgstr "پیکربندی"
+msgstr "تنظیمات"
 
 #. module: web
 #: model:ir.actions.act_window,name:web.action_base_document_layout_configurator
 msgid "Configure your document layout"
-msgstr "پیکربندی طرح بندی اسناد شرکت خود"
+msgstr "تنظیمات طرح بندی اسناد شرکت خود"
 
 #. module: web
 #. odoo-javascript
@@ -12488,7 +12488,7 @@ msgid ""
 "The user will have access to the human resources configuration as well as "
 "statistic reports."
 msgstr ""
-"کاربر به پیکربندی منابع انسانی و همچنین گزارش های آماری دسترسی خواهد داشت."
+"کاربر به تنظیمات منابع انسانی و همچنین گزارش های آماری دسترسی خواهد داشت."
 
 #. module: egp_hr_org_structure
 #: model:res.groups,comment:egp_hr_org_structure.group_tashkil_Layha_Wazaif_Karmand
