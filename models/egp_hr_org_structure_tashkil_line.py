@@ -48,8 +48,8 @@ class TashkilLine(models.Model):
     )
 
     department_district = fields.Many2one(
-        "districts",
-        string="District"
+        'employee.district',
+        string='District',
     )
 
     position_no_of_recruit = fields.Integer(

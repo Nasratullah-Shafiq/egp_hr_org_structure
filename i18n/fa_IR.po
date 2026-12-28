@@ -1,15 +1,15 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
-# 	* egp_hr_org_structure
-# 	* web
 # 	* hr
+# 	* web
+# 	* egp_hr_org_structure
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 06:17+0000\n"
-"PO-Revision-Date: 2026-12-15 06:17+0000\n"
+"POT-Creation-Date: 2026-12-22 07:47+0000\n"
+"PO-Revision-Date: 2026-12-22 07:47+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -975,18 +975,12 @@ msgstr ""
 msgid "<span>Amount</span>"
 msgstr "<span>مبلغ</span>"
 
-#. module: egp_hr_org_structure
-#: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_tashkil_template
-msgid "<span>Department Changed</span>"
-msgstr "ديپارتمنت تغير شده"
-
 #. module: web
 #: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Description</span>"
 msgstr "<span>توضیحات</span>"
 
 #. module: egp_hr_org_structure
-#: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_tashkil_template
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.tashkil_full_page_content
 msgid "<span>In-active</span>"
 msgstr "غير فعال"
@@ -2287,36 +2281,6 @@ msgstr "دور از کار"
 msgid "B button (blood type)"
 msgstr "دکمه B (گروه خونی)"
 
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__b1
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__b1
-msgid "B1"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__b2
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__b2
-msgid "B2"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__b3
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__b3
-msgid "B3"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__b4
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__b4
-msgid "B4"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__b5
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__b5
-msgid "B5"
-msgstr ""
-
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
@@ -2589,36 +2553,6 @@ msgstr "بایت‌ها"
 msgid "Bytes|Kb|Mb|Gb|Tb|Pb|Eb|Zb|Yb"
 msgstr ""
 "بایت|کیلوبایت|مگابایت|گیگابایت|ترابایت|پتابایت|اگزابایت|زتابایت|یوتابایت"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__c1
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__c1
-msgid "C1"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__c2
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__c2
-msgid "C2"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__c3
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__c3
-msgid "C3"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__c4
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__c4
-msgid "C4"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__c5
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__c5
-msgid "C5"
-msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -3359,12 +3293,12 @@ msgstr "تنظیمات پیکربندی"
 #: model:ir.ui.menu,name:hr.menu_human_resources_configuration
 #: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 msgid "Configuration"
-msgstr "پیکربندی"
+msgstr "تنظیمات"
 
 #. module: web
 #: model:ir.actions.act_window,name:web.action_base_document_layout_configurator
 msgid "Configure your document layout"
-msgstr "پیکربندی طرح بندی اسناد شرکت خود"
+msgstr "تنظیمات طرح بندی اسناد شرکت خود"
 
 #. module: web
 #. odoo-javascript
@@ -3761,6 +3695,7 @@ msgstr "تشکيل را ايجاد کنيد"
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__create_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__create_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__create_uid
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__create_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__create_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__create_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__create_uid
@@ -3784,6 +3719,7 @@ msgstr "ساخته شده توسط"
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__create_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__create_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__create_date
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__create_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__create_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__create_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__create_date
@@ -3896,36 +3832,6 @@ msgstr "نمای سفارشی %s متعلق به کاربر %s نیست"
 #, python-format
 msgid "Cyan"
 msgstr "سین"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__d1
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__d1
-msgid "D1"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__d2
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__d2
-msgid "D2"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__d3
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__d3
-msgid "D3"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__d4
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__d4
-msgid "D4"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__d5
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__d5
-msgid "D5"
-msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -4291,6 +4197,11 @@ msgid "Department Based Report"
 msgstr "راپور بست های دیپارتمنت"
 
 #. module: egp_hr_org_structure
+#: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_tashkil_template
+msgid "Department Changed"
+msgstr ""
+
+#. module: egp_hr_org_structure
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.egp_hr_org_structure_department_search_view
 msgid "Department Code"
 msgstr "کد ديپارتمنت"
@@ -4308,7 +4219,7 @@ msgstr "نام دیپارتمنت"
 #: code:addons/hr/static/src/components/department_chart/department_chart.xml:0
 #, python-format
 msgid "Department Organization"
-msgstr "سازماندهی دیپارتمنت"
+msgstr "سازماندهی دپارتمان"
 
 #. module: egp_hr_org_structure
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.department_based_wizard_form
@@ -4332,9 +4243,11 @@ msgstr ""
 msgid "Department_name"
 msgstr "نام دیپارتمنت"
 
-#. module: hr
+#. modules: egp_hr_org_structure, hr
+#: model:ir.actions.act_window,name:egp_hr_org_structure.egp_hr_org_structure_department_action
 #: model:ir.actions.act_window,name:hr.hr_department_kanban_action
 #: model:ir.actions.act_window,name:hr.hr_department_tree_action
+#: model:ir.ui.menu,name:egp_hr_org_structure.egp_hr_org_structure_department_menu
 #: model:ir.ui.menu,name:hr.menu_hr_department_kanban
 #: model:ir.ui.menu,name:hr.menu_hr_department_tree
 #: model_terms:ir.ui.view,arch_db:hr.view_department_filter
@@ -4536,6 +4449,7 @@ msgstr "کانال گفتگو"
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__display_name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__display_name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__display_name
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__display_name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__display_name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__display_name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__display_name
@@ -4803,36 +4717,6 @@ msgstr ""
 #, python-format
 msgid "Dynamic placeholder"
 msgstr "جای‌نگهدار پویا"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__e1
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__e1
-msgid "E1"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__e2
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__e2
-msgid "E2"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__e3
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__e3
-msgid "E3"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__e4
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__e4
-msgid "E4"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__e5
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__e5
-msgid "E5"
-msgstr ""
 
 #. module: egp_hr_org_structure
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.egp_hr_tashkil_gantt_view
@@ -5408,36 +5292,6 @@ msgstr "عبارت نامعتبر است. لطفاً آن را اصلاح کنی
 #, python-format
 msgid "External ID"
 msgstr "آیدی خارجی"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__f1
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__f1
-msgid "F1"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__f2
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__f2
-msgid "F2"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__f3
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__f3
-msgid "F3"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__f4
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__f4
-msgid "F4"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__nta_grade__f5
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__nta_grade__f5
-msgid "F5"
-msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -6125,6 +5979,13 @@ msgstr ""
 "روی دکمه <i class=\"fa fa-cloud-upload fa-fw\"></i> کلیک کنید تا مطمئن شوید "
 "کار شما قبل از خروج از این برگه ذخیره می‌شود."
 
+#. module: egp_hr_org_structure
+#. odoo-python
+#: code:addons/egp_hr_org_structure/wizard/egp_hr_org_structure_tashkil_wizard_report.py:0
+#, python-format
+msgid "Hello  record before generating the report."
+msgstr ""
+
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/views/fields/many2many_tags/many2many_tags_field.xml:0
@@ -6256,6 +6117,7 @@ msgstr "می‌خواهم داده‌ها را به‌روز کنم (صادرا�
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__id
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__id
@@ -6545,6 +6407,7 @@ msgstr "شناسه رکورد غیرقابل دسترسی/گم شده: %s"
 
 #. module: egp_hr_org_structure
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.egp_hr_org_structure_job_search_view
+#: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_tashkil_template
 msgid "Inactive"
 msgstr "غیرفعال"
 
@@ -7153,12 +7016,18 @@ msgid "Job Position"
 msgstr "عنوان وظیفه"
 
 #. module: egp_hr_org_structure
+#: model:ir.model,name:egp_hr_org_structure.model_job_rank
+msgid "Job Position Rank"
+msgstr ""
+
+#. module: egp_hr_org_structure
 #: model:ir.actions.report,name:egp_hr_org_structure.action_report_hr_job
 msgid "Job Position Report"
 msgstr ""
 
 #. modules: egp_hr_org_structure, hr
 #: model:ir.actions.act_window,name:hr.action_hr_job
+#: model:ir.ui.menu,name:egp_hr_org_structure.egp_hr_org_structure_job_position_menu
 #: model:ir.ui.menu,name:egp_hr_org_structure.menu_view_hr_job
 #: model:ir.ui.menu,name:hr.menu_view_hr_job
 msgid "Job Positions"
@@ -7326,6 +7195,7 @@ msgstr "زمان آخرین فعالیت"
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__write_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__write_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__write_uid
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__write_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__write_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__write_uid
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__write_uid
@@ -7349,6 +7219,7 @@ msgstr "آخرین آپدیت شده توسط"
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_districts__write_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__write_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_empty_position_wizard_report__write_date
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__write_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_title__write_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__write_date
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__write_date
@@ -7906,17 +7777,6 @@ msgstr "روش:"
 msgid "Mexican"
 msgstr "مکزیکی"
 
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__military_position_rank
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__change_military_position_rank
-msgid "Military Position Rank"
-msgstr "رتبه بست نظامی"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__military_position_rank
-msgid "Military Rank"
-msgstr "رتبه نظامی"
-
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
@@ -8264,16 +8124,11 @@ msgstr "دکمه NG"
 
 #. module: egp_hr_org_structure
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_type__nta
+#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__job_rank__position_type__nta
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_type__nta
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.dept_based_report_template
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.unlimited_depth_chart_template
 msgid "NTA"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__nta_grade
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__nta_grade
-msgid "NTA Grade"
 msgstr ""
 
 #. modules: egp_hr_org_structure, hr
@@ -8669,7 +8524,7 @@ msgstr "هیچ منویی یافت نشد"
 
 #. module: egp_hr_org_structure
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__no_to_recruit
-msgid "No of vacancies"
+msgid "No of Vacancies"
 msgstr "تعداد"
 
 #. module: web
@@ -9146,7 +9001,7 @@ msgstr "آفلاین"
 #: code:addons/web/static/src/views/form/form_error_dialog/form_error_dialog.xml:0
 #, python-format
 msgid "Oh snap!"
-msgstr "اوه ببخشید!"
+msgstr "اوه لعنتی!"
 
 #. module: web
 #. odoo-javascript
@@ -9720,7 +9575,6 @@ msgstr ""
 #: code:addons/egp_hr_org_structure/wizard/egp_hr_org_structure_tashkil_wizard_report.py:0
 #: code:addons/egp_hr_org_structure/wizard/egp_hr_org_structure_tashkil_wizard_report.py:0
 #: code:addons/egp_hr_org_structure/wizard/egp_hr_org_structure_tashkil_wizard_report.py:0
-#: code:addons/egp_hr_org_structure/wizard/egp_hr_org_structure_tashkil_wizard_report.py:0
 #, python-format
 msgid ""
 "Please select at least one Tashkil record before generating the report."
@@ -9794,7 +9648,10 @@ msgid "Position Name"
 msgstr "نام بست"
 
 #. module: egp_hr_org_structure
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_department_based_wizard__rank_id
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__rank_id
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__change_position_rank
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__rank_id
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.egp_hr_org_structure_job_search_view
 msgid "Position Rank"
 msgstr "رتبه بست"
@@ -9814,6 +9671,7 @@ msgstr "حالت بست"
 
 #. module: egp_hr_org_structure
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__position_type
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__position_type
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_position_wizard_report__position_type
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__position_type
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.empty_position_template
@@ -9977,6 +9835,11 @@ msgstr "قبلی"
 #, python-format
 msgid "Previous (Left-Arrow)"
 msgstr "قبلی (پیکان-چپ)"
+
+#. module: egp_hr_org_structure
+#: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_tashkil_template
+msgid "Previous Department"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -10387,7 +10250,8 @@ msgid "Range"
 msgstr "گستره"
 
 #. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__display_rank
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__rank_id
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__name
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__display_change_rank
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__display_rank
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.dept_based_report_template
@@ -10408,15 +10272,6 @@ msgstr "رتبه بست"
 #, python-format
 msgid "Raspberry"
 msgstr "تمشک"
-
-#. modules: egp_hr_org_structure, hr
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_egp_tashkil__rating_ids
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__rating_ids
-#: model:ir.model.fields,field_description:hr.field_hr_department__rating_ids
-#: model:ir.model.fields,field_description:hr.field_hr_employee__rating_ids
-#: model:ir.model.fields,field_description:hr.field_hr_job__rating_ids
-msgid "Ratings"
-msgstr "رتبه‌ها"
 
 #. module: web
 #. odoo-javascript
@@ -10726,12 +10581,18 @@ msgid "Report To"
 msgstr "گزارش ده به"
 
 #. module: egp_hr_org_structure
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__report_to_position
+msgid "Report To Position"
+msgstr "گزارش دهنده به"
+
+#. module: egp_hr_org_structure
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_custom_job_description_template
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.report_job_summary_template
 msgid "Report to"
 msgstr "گزاش ده به"
 
-#. module: hr
+#. modules: egp_hr_org_structure, hr
+#: model:ir.ui.menu,name:egp_hr_org_structure.egp_hr_org_structure_reporting_menu
 #: model:ir.ui.menu,name:hr.hr_menu_hr_reports
 #: model:ir.ui.menu,name:hr.menu_hr_reporting_timesheet
 msgid "Reporting"
@@ -10953,6 +10814,11 @@ msgstr "شاسی‌بلند"
 #, python-format
 msgid "Sagittarius"
 msgstr "کماندار"
+
+#. module: egp_hr_org_structure
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__salary_amount
+msgid "Salary Amount"
+msgstr "مقدار معاش"
 
 #. module: web
 #. odoo-javascript
@@ -11428,6 +11294,7 @@ msgid "Separator"
 msgstr "جداکننده"
 
 #. modules: egp_hr_org_structure, hr
+#: model:ir.model.fields,field_description:egp_hr_org_structure.field_job_rank__sequence
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__sequence
 #: model:ir.model.fields,field_description:hr.field_hr_contract_type__sequence
 #: model:ir.model.fields,field_description:hr.field_hr_departure_reason__sequence
@@ -11737,18 +11604,6 @@ msgstr "نام کامل همسر"
 #, python-format
 msgid "Stacked"
 msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_department_based_wizard__position_rank
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__position_rank
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_multi_field_wizard_report__position_rank
-msgid "Staff Position Rank"
-msgstr "رتبه بست"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__position_rank
-msgid "Staff_Position Rank"
-msgstr "رتبه بست"
 
 #. module: web
 #. odoo-javascript
@@ -12139,6 +11994,11 @@ msgid "Tashkil Form"
 msgstr "فورم تشکيل"
 
 #. module: egp_hr_org_structure
+#: model:ir.model,name:egp_hr_org_structure.model_tashkil_line
+msgid "Tashkil Line Model"
+msgstr ""
+
+#. module: egp_hr_org_structure
 #: model:ir.model,name:egp_hr_org_structure.model_egp_tashkil
 msgid "Tashkil Model"
 msgstr "مادل تشکیل"
@@ -12179,11 +12039,6 @@ msgstr "سال تشکیل"
 #: model:ir.ui.menu,name:egp_hr_org_structure.egp_hr_org_structure_multiple_field_menu
 msgid "Tashkil all Report"
 msgstr "راپور تشکیل انتخابی"
-
-#. module: egp_hr_org_structure
-#: model:ir.model,name:egp_hr_org_structure.model_tashkil_line
-msgid "Tashkil line Model"
-msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -12348,8 +12203,7 @@ msgstr ""
 "همچنین در تاریخچه قرارداد تأثیر دارد. تنها نوع کارمند باید تحت قرارداد باشد "
 "و تاریخچه قرارداد خواهد داشت."
 
-#. modules: egp_hr_org_structure, hr
-#: model:ir.model.constraint,message:egp_hr_org_structure.constraint_hr_job_no_of_recruitment_positive
+#. module: hr
 #: model:ir.model.constraint,message:hr.constraint_hr_job_no_of_recruitment_positive
 msgid "The expected number of new employees must be positive."
 msgstr "تعداد پیش‌بینی‌شده کارکنان جدید باید مثبت باشد."
@@ -12379,8 +12233,7 @@ msgstr "فیلدهای زیر توسط %s تغییر داده شدند"
 msgid "The manager of %s should be linked to a user."
 msgstr "مدیر %s باید به یک کاربر مرتبط شود."
 
-#. modules: egp_hr_org_structure, hr
-#: model:ir.model.constraint,message:egp_hr_org_structure.constraint_hr_job_name_company_uniq
+#. module: hr
 #: model:ir.model.constraint,message:hr.constraint_hr_job_name_company_uniq
 msgid "The name of the job position must be unique per department in company!"
 msgstr "نام وظیفه باید در هر بخش در شرکت یکتا باشد!"
@@ -12406,6 +12259,13 @@ msgstr ""
 msgid ""
 "The position '%s' is already assigned to the department '%s'. No changes "
 "needed."
+msgstr ""
+
+#. module: egp_hr_org_structure
+#. odoo-python
+#: code:addons/egp_hr_org_structure/models/egp_hr_org_structure_job.py:0
+#, python-format
+msgid "The rank '%s' already exists. Rank names must be unique."
 msgstr ""
 
 #. module: egp_hr_org_structure
@@ -12488,7 +12348,7 @@ msgid ""
 "The user will have access to the human resources configuration as well as "
 "statistic reports."
 msgstr ""
-"کاربر به پیکربندی منابع انسانی و همچنین گزارش های آماری دسترسی خواهد داشت."
+"کاربر به تنظیمات منابع انسانی و همچنین گزارش های آماری دسترسی خواهد داشت."
 
 #. module: egp_hr_org_structure
 #: model:res.groups,comment:egp_hr_org_structure.group_tashkil_Layha_Wazaif_Karmand
@@ -12528,6 +12388,13 @@ msgstr ""
 "تعداد ردیف‌ها بسیار زیاد است (%s ردیف، محدودیت: %s) برای صادر کردن به فرمت "
 "Excel 2007-2013 (.xlsx). در نظر داشته باشید که صادرات را به بخش‌های کوچکتر "
 "تقسیم کنید."
+
+#. module: egp_hr_org_structure
+#. odoo-python
+#: code:addons/egp_hr_org_structure/models/egp_hr_org_structure_tashkil_line.py:0
+#, python-format
+msgid "There is no HR Job linked to this Tashkil position."
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -14038,7 +13905,7 @@ msgstr "شما فقط می توانید با کارمندانی که یک کار
 #: code:addons/hr/models/hr_department.py:0
 #, python-format
 msgid "You cannot create recursive departments."
-msgstr "شما نمی توانید دیپارتمنت‌های بازگشتی (تو در تو) ایجاد کنید."
+msgstr "شما نمی توانید دپارتمان‌های بازگشتی (تو در تو) ایجاد کنید."
 
 #. module: web
 #. odoo-javascript
@@ -14374,11 +14241,6 @@ msgstr "مکان‌هایی که با کارمندان ثبت‌شده مرتب�
 #, python-format
 msgid "adhesive bandage"
 msgstr "پانسمان چسبی"
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__position_wizard_report__position_type__administrative
-msgid "administrative"
-msgstr "ملکی"
 
 #. module: web
 #. odoo-javascript
@@ -18972,6 +18834,11 @@ msgstr "چشم‌انداز شهری"
 #, python-format
 msgid "cityscape at dusk"
 msgstr "شهر در غروب"
+
+#. module: egp_hr_org_structure
+#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__position_wizard_report__position_type__civil
+msgid "civil"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -37497,11 +37364,6 @@ msgstr "تکرار دکمه"
 msgid "repeat single button"
 msgstr "تکرار دکمه واحد"
 
-#. module: egp_hr_org_structure
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__report_to_position
-msgid "report_to_position"
-msgstr "گزارش دهنده به"
-
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
@@ -38237,7 +38099,6 @@ msgstr "سالاد"
 
 #. module: egp_hr_org_structure
 #: model:ir.model.fields,field_description:egp_hr_org_structure.field_hr_job__salary_amount
-#: model:ir.model.fields,field_description:egp_hr_org_structure.field_tashkil_line__salary_amount
 msgid "salary amount"
 msgstr "مقدار معاش"
 
@@ -46434,14 +46295,6 @@ msgid "تمیز مرکزی"
 msgstr ""
 
 #. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__department_based_wizard__position_rank__out_of_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_rank__out_of_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__multi_field_wizard_report__position_rank__out_of_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_rank__out_of_rank
-msgid "خارج رتبه"
-msgstr ""
-
-#. module: egp_hr_org_structure
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_types__services
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__job_title__type__services
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_types__services
@@ -46454,99 +46307,15 @@ msgid "دایمي"
 msgstr ""
 
 #. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__3rd_sergeant
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__3rd_sergeant
-msgid "دریم ساتنمن"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__2nd_sergeant
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__2nd_sergeant
-msgid "دوهم ساتنمن"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__2nd_patrolman
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__2nd_patrolman
-msgid "دوهم ساتونکی"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__2nd_lieutenant
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__2nd_lieutenant
-msgid "دوهم څارن"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__general
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__general
-msgid "سترپاسوال"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__lieutenant_colonel
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__lieutenant_colonel
-msgid "سمونمل"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__colonel
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__colonel
-msgid "سمونوال"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__major
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__major
-msgid "سمونیار"
-msgstr ""
-
-#. module: egp_hr_org_structure
 #: model:hr.contract.type,name:egp_hr_org_structure.hr_contract_type_default_records_contracted
 msgid "قراردادي"
 msgstr ""
 
 #. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__department_based_wizard__position_rank__judicial
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_rank__judicial
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_types__judicial
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__job_title__type__judicial
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__multi_field_wizard_report__position_rank__judicial
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_rank__judicial
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_types__judicial
 msgid "قضایی"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__1st_sergeant
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__1st_sergeant
-msgid "لمړی ساتنمن"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__1st_patrolman
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__1st_patrolman
-msgid "لمړی ساتونکی"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__1st_lieutenant
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__1st_lieutenant
-msgid "لمړی څارن"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__lieutenant_general
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__lieutenant_general
-msgid "لوی پاسوال"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__department_based_wizard__position_rank__superior_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_rank__superior_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__multi_field_wizard_report__position_rank__superior_rank
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_rank__superior_rank
-msgid "مافوق رتبه"
 msgstr ""
 
 #. module: egp_hr_org_structure
@@ -46562,14 +46331,9 @@ msgid "مرکز"
 msgstr ""
 
 #. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__brigadier_general
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__brigadier_general
-msgid "مل پاسوال"
-msgstr ""
-
-#. module: egp_hr_org_structure
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_department__department_type__administrative
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_type__civil
+#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__job_rank__position_type__civil
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__department_type__administrative
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_type__civil
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.dept_based_report_template
@@ -46581,24 +46345,13 @@ msgstr ""
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_department__court_level__نظامی
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_department__department_type__military
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__position_type__military
+#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__job_rank__position_type__military
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__court_level__نظامی
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__department_type__military
 #: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__position_type__military
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.dept_based_report_template
 #: model_terms:ir.ui.view,arch_db:egp_hr_org_structure.unlimited_depth_chart_template
 msgid "نظامی"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__major_general
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__major_general
-msgid "پاسوال"
-msgstr ""
-
-#. module: egp_hr_org_structure
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__hr_job__military_position_rank__captain
-#: model:ir.model.fields.selection,name:egp_hr_org_structure.selection__tashkil_line__military_position_rank__captain
-msgid "څارمن"
 msgstr ""
 
 #. module: web
