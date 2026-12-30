@@ -750,8 +750,8 @@
         <field name="name">Guldara</field>
         <field name="province_id" ref="state_af_kabul"/>
     </record>
-    <record id="district_kabul_kabul" model="employee.district">
-        <field name="name">Kabul</field>
+    <record id="district_kabul_kabul_city" model="employee.district">
+        <field name="name">Kabul City</field>
         <field name="province_id" ref="state_af_kabul"/>
     </record>
     <record id="district_kabul_kalakan" model="employee.district">

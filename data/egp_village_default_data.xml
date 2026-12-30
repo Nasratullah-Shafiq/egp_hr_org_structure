@@ -1,0 +1,115 @@
+<odoo>
+    <!-- Kabul City Municipal Districts -->
+
+    <record id="village_kabul_city_district_1" model="employee.village">
+        <field name="name">Municipal District One</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_2" model="employee.village">
+        <field name="name">Municipal District Two</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_3" model="employee.village">
+        <field name="name">Municipal District Three</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_4" model="employee.village">
+        <field name="name">Municipal District Four</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_5" model="employee.village">
+        <field name="name">Municipal District Five</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_6" model="employee.village">
+        <field name="name">Municipal District Six</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_7" model="employee.village">
+        <field name="name">Municipal District Seven</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_8" model="employee.village">
+        <field name="name">Municipal District Eight</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_9" model="employee.village">
+        <field name="name">Municipal District Nine</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_10" model="employee.village">
+        <field name="name">Municipal District Ten</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_11" model="employee.village">
+        <field name="name">Municipal District Eleven</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_12" model="employee.village">
+        <field name="name">Municipal District Twelve</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_13" model="employee.village">
+        <field name="name">Municipal District Thirteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_14" model="employee.village">
+        <field name="name">Municipal District Fourteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_15" model="employee.village">
+        <field name="name">Municipal District Fifteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_16" model="employee.village">
+        <field name="name">Municipal District Sixteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_17" model="employee.village">
+        <field name="name">Municipal District Seventeen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_18" model="employee.village">
+        <field name="name">Municipal District Eighteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_19" model="employee.village">
+        <field name="name">Municipal District Nineteen</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_20" model="employee.village">
+        <field name="name">Municipal District Twenty</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_21" model="employee.village">
+        <field name="name">Municipal District Twenty One</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+    <record id="village_kabul_city_district_22" model="employee.village">
+        <field name="name">Municipal District Twenty Two</field>
+        <field name="district_id" ref="district_kabul_kabul_city"/>
+    </record>
+
+
+</odoo>
